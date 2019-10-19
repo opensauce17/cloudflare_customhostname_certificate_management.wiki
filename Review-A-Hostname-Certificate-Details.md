@@ -1,4 +1,4 @@
-Review A Hostname Certificate Details
+## Review A Hostname Certificate Details
 
 Running the script with the required arguments will reveal the details of the certificate on Cloudflare associated with the supplied hostname. It will also display:
 
