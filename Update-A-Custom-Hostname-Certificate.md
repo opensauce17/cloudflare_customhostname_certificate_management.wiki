@@ -1,4 +1,4 @@
-# Update A Custom Hostname Certificate
+## Update A Custom Hostname Certificate
 
 Running the script with the required arguments will begin the update process. The script will do the following:
  
